@@ -5,3 +5,23 @@
    These are the general ideas that I want to put into the map to make it fun for players to play on. 
 * Have three levels
 * The bottom floor being a flooded area to indicate it being a basement like area. 
+* A few weapons on each side of the floor.
+* Ramps on each side to make it easier for players to move up and down the floors.
+
+
+## 10/18/2020 First time mapping
+   During this time, I mapped out what I wanted the maps to look at which are seen on the 2D Mapping section.
+  
+   There were a few more updates to the map.
+*Started the mapping process using greyboxing.
+*Tested out how big I want the map to be.
+
+
+## 10/21/2020 Finished the outline of the map
+   I went ahead and started mapping out the floors that are meant to be in the multiplayer map.
+*Added spawn points
+*Added ramps
+*Added lighting
+
+## 10/24/2020 Bumps in the road
+   As I was going through the map making process, I had second thoughts as to having a bottom flooded floor. It doesn't seem very useful and it didn't seem like a good area to be in when there is another two floors with ramps. I might decide to block it off for now. I will have to see after playtesting if it is better to keep it.
