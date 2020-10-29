@@ -23,5 +23,5 @@
 *Added ramps
 *Added lighting
 
-## 10/24/2020 Bumps in the road
+## 10/24/2020 Bump in the road
    As I was going through the map making process, I had second thoughts as to having a bottom flooded floor. It doesn't seem very useful and it didn't seem like a good area to be in when there is another two floors with ramps. I might decide to block it off for now. I will have to see after playtesting if it is better to keep it.
