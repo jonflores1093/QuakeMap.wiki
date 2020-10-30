@@ -25,3 +25,6 @@
 
 ## 10/24/2020 Bump in the road
    As I was going through the map making process, I had second thoughts as to having a bottom flooded floor. It doesn't seem very useful and it didn't seem like a good area to be in when there is another two floors with ramps. I might decide to block it off for now. I will have to see after playtesting if it is better to keep it.
+
+## 10/26/2020 Video on Greyboxing
+   As I was making the video, I realized that the bottom flooded floor didn't seem very useful so I decided to block it off for now until I could come up with a way to make it better. I also realized that the map was bland and didn't have much cover so I'm going to update the map again with some covers before adding textures to it.
