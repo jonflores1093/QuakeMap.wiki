@@ -30,4 +30,4 @@
    As I was making the video, I realized that the bottom flooded floor didn't seem very useful so I decided to block it off for now until I could come up with a way to make it better. I also realized that the map was bland and didn't have much cover so I'm going to update the map again with some covers before adding textures to it.
 
 ## 11/1/2020 Finished Multiplayer Map
-   [This link ](https://youtu.be/egEXpToNQp4)is a video to some explanation about the level I decided to make for Quake Multiplayer. 
+   [This link ](https://youtu.be/egEXpToNQp4)is a video to some explanation about the level I decided to make for Quake Multiplayer. I had some set backs to show any data on the map being play tested, however I did receive feedback from a few about some of the changes and that is what is being showed in that video. I also explain some things I wanted to add, but overall I think it was a good attempt at a first level using Trenchbroom. I think I want to try and modify it a bit more to make it better later one. 
